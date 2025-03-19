@@ -1,3 +1,10 @@
+**Note:** This respository is a research fork of the primary nestedcv package
+originally written by Myles Lewis and others (located
+[here](https://github.com/myles-lewis/nestedcv)). This fork contains changes and
+experimental features written by Ryan C. Thompson to support research performed
+in the [Beckmann Laboratory](https://labs.icahn.mssm.edu/beckmannlab/) at the
+[Icahn School of Medicine at Mount Sinai](https://icahn.mssm.edu/).
+
 # nestedcv
 
 [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/nestedcv)](https://cran.r-project.org/package=nestedcv)
