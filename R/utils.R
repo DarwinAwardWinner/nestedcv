@@ -74,6 +74,7 @@ spaces <- function(n) {
 #' effect until the end of the current function. After that, the originally
 #' registered foreach backend will be restored.
 #'
+#' @param flavor See [doFuture::registerDoFuture()].
 #' @param .local_envir The environment to which exit handlers should be
 #'   attached. Users should generally not need to set this argument. See the
 #'   `envir` option of [withr::defer()].
@@ -101,5 +102,6 @@ local_registerDoFuture <- withr::local_(
     old_dopar <- Filter(\(x) !is.null(x), old_dopar)
     res <- do.call(setDoPar, old_dopar)
   },
-  get = \(...) getNamespace("doFuture")$.getDoPar()
+  get = \(...) getNamespace("doFuture")$.getDoPar(),
+  new = FALSE
 )

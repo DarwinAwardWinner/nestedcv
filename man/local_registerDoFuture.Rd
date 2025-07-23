@@ -4,9 +4,14 @@
 \alias{local_registerDoFuture}
 \title{Locally \code{registerDoFuture()} until end of the current function}
 \usage{
-local_registerDoFuture(.local_envir = parent.frame())
+local_registerDoFuture(
+  flavor = c("\%dopar\%", "\%dofuture\%"),
+  .local_envir = parent.frame()
+)
 }
 \arguments{
+\item{flavor}{See \code{\link[doFuture:registerDoFuture]{doFuture::registerDoFuture()}}.}
+
 \item{.local_envir}{The environment to which exit handlers should be
 attached. Users should generally not need to set this argument. See the
 \code{envir} option of \code{\link[withr:defer]{withr::defer()}}.}
